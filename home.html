@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script type="text/javascript">
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('Assets/Image/home button.png','Assets/Image/about button.png','Assets/Image/artists button.png','Assets/Image/ticket button.png','Assets/Image/workshops button.png')">
+<table width="735" border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr>
+      <td colspan="5" style="text-align: center"><img src="Assets/Image/header.png" alt="Logo with black text on a colourful background" width="500" height="250" align="middle"/>
+    </tr>
+    <tr>
+      <td width="125"><a href="home.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Home','','Assets/Image/home button.png',1)"><img src="Assets/Image/home button.png" alt="Home button" width="125" height="50" id="Home"></a></td>
+      <td width="125"><a href="about.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('About','','Assets/Image/about button.png',1)"><img src="Assets/Image/about button.png" alt="About button" width="125" height="50" id="About"></a></td>
+      <td width="150"><a href="artists.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Artists','','Assets/Image/artists button.png',1)"><img src="Assets/Image/artists button.png" alt="Artists button" width="150" height="50" id="Artists"></a></td>
+      <td width="150"><a href="tickets.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Tickets','','Assets/Image/ticket button.png',1)"><img src="Assets/Image/ticket button.png" alt="Tickets button" width="150" height="50" id="Tickets"></a></td>
+      <td width="175"><a href="workshops.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Workshops','','Assets/Image/workshops button.png',1)"><img src="Assets/Image/workshops button.png" alt="Workshops button" width="175" height="50" id="Workshops"></a></td>
+    </tr>
+    <tr>
+      <td colspan="5" style="text-align: center"><img src="Assets/Image/cover image.png" alt="" width="500" height="300" align="middle"/></td>
+    </tr>
+  </tbody>
+</table>
+<h1>Stanford Youth Arts</h1>
+	<table width="1370" border="0" cellspacing="0" cellpadding="0">
+	  <tbody>
+	    <tr>
+	      <td width="505" height="271"><img src="Assets/Image/flying cash.jpg" alt="Flying cash in a concert" width="500" height="250" align="middle"/></td>
+	      <td width="183">Here, you can get a bit richer by catching the cash that flies in the air whilst you party! Cash is guaranteed not to be fake.</td>
+	      <td width="500"><img src="Assets/Image/yellow and red.jpg" width="496" height="250" alt=""/></td>
+	      <td width="182">Feel red and yellow instead of blue in this vibrant concert!</td>
+        </tr>
+	    <tr>
+	      <td><img src="Assets/Image/confetti explosion.jpg" width="500" height="250" alt=""/></td>
+	      <td>Come to this Las Palmas concert, where you rock off your body to awesome beats and put your hands in the air like you just don't care!</td>
+	      <td><img src="Assets/Image/many colours.jpg" width="495" height="250" alt=""/></td>
+	      <td>Get messy in this colour festival with your family and friends! Make sure to wear a white shirt, so that you don't ruin your usual clothes.</td>
+        </tr>
+      </tbody>
+</table>
+	<p>&nbsp;</p>
+</body>
+</html>

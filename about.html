@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>About</title>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+</head>
+<body>
+		
+	<table width="1438" border="1" cellspacing="0" cellpadding="0">
+  <tbody>
+    <tr>
+      <td colspan="5" style="text-align: center"><img src="Assets/Image/header.png" alt="" width="500" height="250" align="centre"/>
+    </tr>
+    <tr>
+      <td width="281"><a href="home.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('home','','Assets/Image/home button.png',0)"><img src="Assets/Image/home button.png" alt="" width="206" height="70" id="home"></a></td>
+      <td width="303"><a href="about.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('about','','Assets/Image/about button.png',0)"><img src="Assets/Image/about button.png" alt="" width="206" height="70" id="about"></a></td>
+      <td width="291"><a href="artists.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('artists','','Assets/Image/artists button.png',0)"><img src="Assets/Image/artists button.png" alt="" width="227" height="70" id="artists"></a></td>
+      <td width="282"><a href="tickets.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('tickets','','Assets/Image/ticket button.png',0)"><img src="Assets/Image/ticket button.png" alt="" width="240" height="65" id="tickets"></a></td>
+      <td width="269"><a href="workshops.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('workshops','','Assets/Image/workshops button.png',0)"><img src="Assets/Image/workshops button.png" alt="" width="270" height="70" id="workshops"></a></td>
+    </tr>
+    
+  </tbody>
+</table>
+	<table width="1440" border="1">
+  <tbody>
+    <tr>
+      <td width="500"><img src="Assets/Image/yellow lighting.jpg" width="500" height="500" alt=""/></td>
+      <td width="422">Welcome to the official hub of the <strong>Stanford Youth Arts Festival</strong>, a high-energy celebration dedicated to the next generation of creative pioneers. This is where music, art and community collide to showcase the incredible talent of emerging musicians and visual artists. Our mission is to bring the festival experience directly to you. Whether you're looking to discover the stories behind our featured performers, dive into immersive photo and video galleries from past events or secure your spot at an upcoming concert, you'll find it all here. Beyond the stage, we offer a range of interactive workshops designed to spark your own creativity and help you sharpen your craft alongside industry pros. Stay in the loop with our real-time social media updates, grab your tickets with ease and explore everything our creative community has to offer. We’ve built this space to be as bold, vibrant and accessible as the artists we represent—so dive in, get inspired and join us in making some noise!</td>
+      <td width="496"><img src="Assets/Image/confetti.jpg" width="500" height="500" alt=""/></td>
+    </tr>
+  </tbody>
+</table>	
+	
+</body>
+</html>
+	
